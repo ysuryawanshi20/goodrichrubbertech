@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+Host: https://www.goodrichrubbertech.com
+Sitemap: https://www.goodrichrubbertech.com/sitemap.xml
